@@ -1,17 +1,22 @@
 :root {
-  --bg: #fef6ff;
-  --bg-grad-1: #ffe6f2;
-  --bg-grad-2: #e6f0ff;
+  --bg: #fbf9ff;
+  --bg-grad-1: #f4effa;
+  --bg-grad-2: #eef2fb;
   --ink: #3a2e5c;
-  --purple: #7c5cff;
-  --purple-dark: #5a3fd6;
+  --purple: #8574d4;
+  --purple-dark: #6553b8;
   --yellow: #ffd23f;
   --pink: #ff6fae;
   --green: #34d399;
-  --red: #ff5c73;
+  --red: #e06b7d;
   --cell: #ffffff;
-  --cell-given: #efe9ff;
-  --shadow: 0 6px 0 rgba(90, 63, 214, 0.25);
+  --cell-given: #f0ecfa;
+  /* Soft, low-saturation tints for cell highlights. */
+  --hi-selected: #e7e1fb;
+  --hi-same: #fbf1d6;
+  --hi-peer: #f5f1fb;
+  --hi-conflict: #fbe4e8;
+  --shadow: 0 5px 0 rgba(101, 83, 184, 0.18);
 
   font-family: 'Baloo 2', 'Comic Sans MS', 'Segoe UI', system-ui, sans-serif;
   color: var(--ink);

@@ -9,13 +9,13 @@ export function WinOverlay({ onPlayAgain }: WinOverlayProps) {
   return (
     <div className="win" role="dialog" aria-modal="true" aria-label="Gewonnen">
       <div className="win__confetti" aria-hidden="true">
-        {Array.from({ length: 24 }, (_, i) => (
+        {Array.from({ length: 10 }, (_, i) => (
           <span
             key={i}
             className="win__piece"
             style={{
               left: `${(i * 37) % 100}%`,
-              animationDelay: `${(i % 8) * 0.15}s`,
+              animationDelay: `${(i % 5) * 0.35}s`,
             }}
           >
             {CONFETTI[i % CONFETTI.length]}
