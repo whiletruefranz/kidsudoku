@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/board.tsx","./src/components/cell.tsx","./src/components/controls.tsx","./src/components/difficultypicker.tsx","./src/components/numberpad.tsx","./src/components/winoverlay.tsx","./src/hooks/usegame.ts","./src/lib/sudoku.test.ts","./src/lib/sudoku.ts"],"version":"5.9.3"}

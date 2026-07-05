@@ -1,0 +1,40 @@
+:root {
+  --bg: #fef6ff;
+  --bg-grad-1: #ffe6f2;
+  --bg-grad-2: #e6f0ff;
+  --ink: #3a2e5c;
+  --purple: #7c5cff;
+  --purple-dark: #5a3fd6;
+  --yellow: #ffd23f;
+  --pink: #ff6fae;
+  --green: #34d399;
+  --red: #ff5c73;
+  --cell: #ffffff;
+  --cell-given: #efe9ff;
+  --shadow: 0 6px 0 rgba(90, 63, 214, 0.25);
+
+  font-family: 'Baloo 2', 'Comic Sans MS', 'Segoe UI', system-ui, sans-serif;
+  color: var(--ink);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: linear-gradient(160deg, var(--bg-grad-1), var(--bg-grad-2));
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
