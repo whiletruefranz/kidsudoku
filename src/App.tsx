@@ -69,18 +69,22 @@ export default function App() {
 
       <DifficultyPicker value={difficulty} onChange={handleDifficulty} />
 
-      <Board board={board} puzzle={puzzle} selected={selected} onSelect={handleSelect} />
+      <main className="game">
+        <Board board={board} puzzle={puzzle} selected={selected} onSelect={handleSelect} />
 
-      <NumberPad onInput={handleInput} disabled={!canEdit} />
+        <div className="panel">
+          <NumberPad onInput={handleInput} disabled={!canEdit} />
 
-      <Controls
-        onUndo={() => dispatch({ type: 'UNDO' })}
-        onErase={() => dispatch({ type: 'ERASE' })}
-        onHint={() => dispatch({ type: 'HINT' })}
-        onNewGame={() => dispatch({ type: 'NEW_GAME' })}
-        canUndo={history.length > 0}
-        canEdit={canEdit}
-      />
+          <Controls
+            onUndo={() => dispatch({ type: 'UNDO' })}
+            onErase={() => dispatch({ type: 'ERASE' })}
+            onHint={() => dispatch({ type: 'HINT' })}
+            onNewGame={() => dispatch({ type: 'NEW_GAME' })}
+            canUndo={history.length > 0}
+            canEdit={canEdit}
+          />
+        </div>
+      </main>
 
       {status === 'won' && (
         <WinOverlay onPlayAgain={() => dispatch({ type: 'NEW_GAME' })} />
